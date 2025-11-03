@@ -1,0 +1,9 @@
+let numero=parseFloat(prompt("Ingresar un nemero"));
+const cuadrado= Math.pow(numero,2);
+const cubo= Math.pow(numero,3);
+const raiz= Math.sqrt(numero);
+
+console.log(`Cuadrado: ${cuadrado}`);
+console.log(`Cubo: ${cubo}`);
+console.log(`Raiz: ${raiz}`);
+
